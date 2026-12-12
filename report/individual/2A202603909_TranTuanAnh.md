@@ -81,7 +81,7 @@ Lần chạy thành công: 2026-12-12 10:17:51–10:17:59 UTC, model `gemini-3.5
 - **Release:**
   - `release --candidate release/bundles/v2.yaml --judge-timeout 0.3` → **PAUSED**, release `rel-d33b623805`, lý do `judge_coverage=0.65 < 0.9` cho cả baseline và candidate. Evidence: `submission/reports/rel-d33b623805-{baseline,candidate,gate}.json`, log [cp4-release-paused.txt](../../submission/evidence/cp4-release-paused.txt). Production vẫn v1.
   - `release --candidate release/bundles/v2.yaml` → **PROMOTED**, release `rel-63caf2ad9d`, gate PASS 5/5 check. Evidence: `submission/reports/rel-63caf2ad9d-{baseline,candidate,gate}.json`, log [cp4-release-promoted.txt](../../submission/evidence/cp4-release-promoted.txt). Production → v2 `sha256:2fb7f8af5acf02cf`.
-- **PR có check `eval-gate` xanh:** https://github.com/Tanh0406/K5-Track2-DAY26-TranTuanAnh-2A202603909-LLMOps-AgentOps-Release-Observability/pull/1 (ảnh `submission/evidence/cp4-pr-green.png`). Chạy `ci` ở local trước: [cp4-ci-v2-local.txt](../../submission/evidence/cp4-ci-v2-local.txt) (PASS, exit 0).
+- **PR có check `eval-gate` xanh:** https://github.com/Tanh0406/K5-Track2-DAY26-TranTuanAnh-2A202603909-LLMOps-AgentOps-Release-Observability/pull/1 (ảnh `submission/evidence/cp4-pr-green.png`, `cp4-pr-green-checks.png`; check `eval-gate` on `pull_request`: GATE PASS). Chạy `ci` ở local trước: [cp4-ci-v2-local.txt](../../submission/evidence/cp4-ci-v2-local.txt) (PASS, exit 0).
 - **So sánh trace v1 và v2 trên cùng ticket** (release `rel-63caf2ad9d`, version `v1-417e8368` và `cand-2fb7f8af`; ảnh `cp4-trace-v1-vs-v2.png`):
   - T053 (trễ 8 ngày): v1 `5d59e9547c165d4e4ef7903a4395c82a` → `"priority": "P2"` (sai) · v2 `8a7d96812ff648764c211f19191bfd16` → `"priority": "P1"` (đúng).
   - T027 (câu hỏi tài khoản): v1 `ff33b7d563b7e2a25e263f6237052a47` → `P1` (sai) · v2 `9d84477938f04b518953a01202ac1711` → `P3` (đúng).
@@ -142,7 +142,7 @@ Prompt, model và tool giữ nguyên; chỉ `max_tokens` bị giảm 256 → 40.
 - Override bắt buộc 2 người duyệt, tự rollback khi metric production tụt, và không cho override khi `json_valid_rate` < 50%.
 - Phát hành qua canary (B1): hotfix chỉ nhận 5% session mới trước; analyzer FAIL thì abort.
 
-**PR có check `eval-gate` đỏ:** PR #2 (ảnh `submission/evidence/cp5-pr-red.png`). Gate local: [cp5-ci-v3-local.txt](../../submission/evidence/cp5-ci-v3-local.txt) (FAIL, exit 1).
+**PR có check `eval-gate` đỏ:** https://github.com/Tanh0406/K5-Track2-DAY26-TranTuanAnh-2A202603909-LLMOps-AgentOps-Release-Observability/pull/2 (ảnh `submission/evidence/cp5-pr-red.png`, `cp5-pr-red-checks.png`; GATE FAIL, không merge). Gate local: [cp5-ci-v3-local.txt](../../submission/evidence/cp5-ci-v3-local.txt) (FAIL, exit 1).
 
 **Trạng thái cuối** ([cp5-status-final.txt](../../submission/evidence/cp5-status-final.txt)): `production -> v2 sha256:2fb7f8af5acf02cf`. 5 dòng audit cuối: `paused`, `promoted`, `blocked`, `override-promoted`, `rolled-back`.
 
