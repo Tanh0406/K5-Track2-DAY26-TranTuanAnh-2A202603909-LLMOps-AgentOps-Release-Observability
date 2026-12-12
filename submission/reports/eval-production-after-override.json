@@ -1,0 +1,354 @@
+{
+  "run_id": "eval-main-2b1431c6",
+  "run_label": "eval-main",
+  "created_at": "2026-12-12T10:31:10+00:00",
+  "student_id": "2A202603909",
+  "bundle": {
+    "name": "logix-ops-triage",
+    "path": "D:/AI20K/day26/release/bundles/v3-hotfix.yaml",
+    "digest": "sha256:1167deaa6f321120",
+    "model": "logix-mini",
+    "version_label": "v3-1167deaa"
+  },
+  "dataset": {
+    "version": "ds-f15046eda5",
+    "n": 20,
+    "judge_timeout": 0.0
+  },
+  "traced": true,
+  "metrics": {
+    "n": 20,
+    "scored": 20,
+    "judge_coverage": 1.0,
+    "json_valid_rate": 0.0,
+    "category_acc": 0.0,
+    "priority_acc": 0.0,
+    "escalate_acc": 0.0,
+    "score": 0.0,
+    "tool_error_rate": 0.0,
+    "p95_latency_ms": 986.9,
+    "cost_per_item_usd": 7.3e-05
+  },
+  "items": [
+    {
+      "ticket_id": "T013",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": false,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 757.2,
+      "cost_usd": 7.515000000000001e-05,
+      "output": "{\"category\": \"hang_hong\", \"priority\": \"P1\", \"escalate\": true, \"summary\": \"[hang_hong/P1] Đơn LX636102: màn hình 27 inch ",
+      "trace_id": "e8df01f7fb3903e2beda5b3946956176"
+    },
+    {
+      "ticket_id": "T016",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": true,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 992.3,
+      "cost_usd": 7.2e-05,
+      "output": "{\"category\": \"sai_dia_chi\", \"priority\": \"P2\", \"escalate\": false, \"summary\": \"[sai_dia_chi/P2] Đơn LX304038 ghi sai số nh",
+      "trace_id": "8c833c9c9b78795c63a40ef3ef5aec30"
+    },
+    {
+      "ticket_id": "T017",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": false,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 787.7,
+      "cost_usd": 7.544999999999999e-05,
+      "output": "{\"category\": \"hang_hong\", \"priority\": \"P1\", \"escalate\": true, \"summary\": \"[hang_hong/P1] Nhận nồi chiên không dầu sáng n",
+      "trace_id": "09dd26fbd92cdcf1d17dc2e58de5c642"
+    },
+    {
+      "ticket_id": "T018",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": true,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 937.5,
+      "cost_usd": 7.484999999999999e-05,
+      "output": "{\"category\": \"sai_dia_chi\", \"priority\": \"P1\", \"escalate\": true, \"summary\": \"[sai_dia_chi/P1] Mã đơn LX766274: hệ thống b",
+      "trace_id": "514206fb081b6617cb843dcc987aa3bf"
+    },
+    {
+      "ticket_id": "T025",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": true,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 911.2,
+      "cost_usd": 7.23e-05,
+      "output": "{\"category\": \"sai_dia_chi\", \"priority\": \"P2\", \"escalate\": false, \"summary\": \"[sai_dia_chi/P2] Đơn LX581104 ghi sai số nh",
+      "trace_id": "83dea517440b9f2b6c51c73b825e2abd"
+    },
+    {
+      "ticket_id": "T026",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": false,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 736.0,
+      "cost_usd": 7.154999999999999e-05,
+      "output": "{\"category\": \"hoan_tien\", \"priority\": \"P2\", \"escalate\": false, \"summary\": \"[hoan_tien/P2] Tôi đã hủy đơn LX281785 từ tuầ",
+      "trace_id": "26fab35d0367a8e6a1def91fd16f3e0a"
+    },
+    {
+      "ticket_id": "T027",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": false,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 831.2,
+      "cost_usd": 7.08e-05,
+      "output": "{\"category\": \"khac\", \"priority\": \"P3\", \"escalate\": false, \"summary\": \"[khac/P3] Làm sao để đổi số điện thoại trên tài kh",
+      "trace_id": "313c534928660092fd5e42ed0daab777"
+    },
+    {
+      "ticket_id": "T028",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": true,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 907.0,
+      "cost_usd": 7.2e-05,
+      "output": "{\"category\": \"sai_dia_chi\", \"priority\": \"P2\", \"escalate\": false, \"summary\": \"[sai_dia_chi/P2] Shipper giao đơn LX244411 ",
+      "trace_id": "6795a82f6d8cfc9679b6de126fcddff8"
+    },
+    {
+      "ticket_id": "T029",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": true,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 916.9,
+      "cost_usd": 7.290000000000001e-05,
+      "output": "{\"category\": \"giao_tre\", \"priority\": \"P2\", \"escalate\": false, \"summary\": \"[giao_tre/P2] Mã đơn LX296292: hệ thống báo gi",
+      "trace_id": "99f897078fe27875474f59510e2013e7"
+    },
+    {
+      "ticket_id": "T031",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": false,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 841.5,
+      "cost_usd": 7.56e-05,
+      "output": "{\"category\": \"hang_hong\", \"priority\": \"P1\", \"escalate\": true, \"summary\": \"[hang_hong/P1] Nhận nồi chiên không dầu sáng n",
+      "trace_id": "6611bd6dc1fa0318b8e253961ffd7175"
+    },
+    {
+      "ticket_id": "T035",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": true,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 980.2,
+      "cost_usd": 7.290000000000001e-05,
+      "output": "{\"category\": \"giao_tre\", \"priority\": \"P2\", \"escalate\": false, \"summary\": \"[giao_tre/P2] Mã đơn LX201114: hệ thống báo gi",
+      "trace_id": "a7f8319ec2d2454ffdeec2ab499f9517"
+    },
+    {
+      "ticket_id": "T042",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": false,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 734.6,
+      "cost_usd": 7.08e-05,
+      "output": "{\"category\": \"khac\", \"priority\": \"P3\", \"escalate\": false, \"summary\": \"[khac/P3] Làm sao để đổi số điện thoại trên tài kh",
+      "trace_id": "5a3bbf387adf167a9358f3c7c9e3d814"
+    },
+    {
+      "ticket_id": "T048",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": true,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 966.0,
+      "cost_usd": 7.185e-05,
+      "output": "{\"category\": \"sai_dia_chi\", \"priority\": \"P2\", \"escalate\": false, \"summary\": \"[sai_dia_chi/P2] Tôi đã đổi địa chỉ nhận sa",
+      "trace_id": "fd30aa90e9922faf88a87ac4300e26f1"
+    },
+    {
+      "ticket_id": "T049",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": true,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 944.4,
+      "cost_usd": 7.379999999999999e-05,
+      "output": "{\"category\": \"sai_dia_chi\", \"priority\": \"P1\", \"escalate\": false, \"summary\": \"[sai_dia_chi/P1] Shipper giao đơn LX981487 ",
+      "trace_id": "75436c03f96946285a448892c7411074"
+    },
+    {
+      "ticket_id": "T050",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": false,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 732.8,
+      "cost_usd": 7.11e-05,
+      "output": "{\"category\": \"khac\", \"priority\": \"P3\", \"escalate\": false, \"summary\": \"[khac/P3] Cho tôi hỏi LogiX có nhận gửi hàng đi Hu",
+      "trace_id": "c1dbe3646506bf58822e2fd956d59f54"
+    },
+    {
+      "ticket_id": "T053",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": true,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 986.9,
+      "cost_usd": 7.290000000000001e-05,
+      "output": "{\"category\": \"giao_tre\", \"priority\": \"P1\", \"escalate\": true, \"summary\": \"[giao_tre/P1] Tôi chờ đơn LX471649 (tủ lạnh min",
+      "trace_id": "8eb274464e34dedc372ebe2ae243c67a"
+    },
+    {
+      "ticket_id": "T054",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": true,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 967.7,
+      "cost_usd": 7.379999999999999e-05,
+      "output": "{\"category\": \"sai_dia_chi\", \"priority\": \"P2\", \"escalate\": false, \"summary\": \"[sai_dia_chi/P2] Tôi đã đổi địa chỉ nhận sa",
+      "trace_id": "6d5826277d8f8e61839d148fea0b7b8e"
+    },
+    {
+      "ticket_id": "T055",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": false,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 801.1,
+      "cost_usd": 7.335e-05,
+      "output": "{\"category\": \"khac\", \"priority\": \"P3\", \"escalate\": false, \"summary\": \"[khac/P3] Cho tôi hỏi LogiX có nhận gửi hàng đi Cầ",
+      "trace_id": "39864c9abac6444227609c8586d69b38"
+    },
+    {
+      "ticket_id": "T057",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": false,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 793.5,
+      "cost_usd": 7.290000000000001e-05,
+      "output": "{\"category\": \"hang_hong\", \"priority\": \"P2\", \"escalate\": false, \"summary\": \"[hang_hong/P2] Nhận bộ chén sứ sáng nay thì h",
+      "trace_id": "a7cefd8b9af66c57ecaaf0b182e42ae4"
+    },
+    {
+      "ticket_id": "T058",
+      "json_valid": false,
+      "finish_reason": "length",
+      "tool_error": false,
+      "needs_lookup": true,
+      "correct": {
+        "category": false,
+        "priority": false,
+        "escalate": false
+      },
+      "latency_ms": 983.8,
+      "cost_usd": 7.335e-05,
+      "output": "{\"category\": \"giao_tre\", \"priority\": \"P2\", \"escalate\": false, \"summary\": \"[giao_tre/P2] Tôi chờ đơn LX297863 (bình hoa t",
+      "trace_id": "9fd6375749e8739ac181af1d22b24d29"
+    }
+  ]
+}

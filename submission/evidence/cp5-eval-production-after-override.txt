@@ -1,0 +1,4 @@
+$ python src/run.py eval --label production --out submission/reports/eval-production-after-override.json
+v3-hotfix.yaml [sha256:1167deaa6f321120] dataset ds-f15046eda5
+  n=20 (chấm 20, coverage 100.0%) | score 0.0% [cat 0.0%, pri 0.0%, esc 0.0%] | json_valid 0.0% | tool_err 0.0% | p95 987 ms | cost/item $0.000073
+  report: submission\reports\eval-production-after-override.json

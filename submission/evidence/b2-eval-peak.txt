@@ -1,0 +1,4 @@
+$ python src/run.py eval --label production --dataset peak
+v2.yaml [sha256:2fb7f8af5acf02cf] dataset ds-8fef0c3c26
+  n=20 (chấm 20, coverage 100.0%) | score 90.0% [cat 85.0%, pri 95.0%, esc 90.0%] | json_valid 95.0% | tool_err 0.0% | p95 1138 ms | cost/item $0.000085
+  report: D:\AI20K\day26\submission\reports\eval-v2-2fb7f8af.json

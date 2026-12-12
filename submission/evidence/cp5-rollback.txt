@@ -1,0 +1,2 @@
+$ python src/run.py rollback --to-version 2 --reason "Hotfix v3 (max_tokens 40) làm JSON hỏng 100%, score 0% trên production" --ticket INC-2612
+Đã rollback: production -> v2 (release rel-116847c221)

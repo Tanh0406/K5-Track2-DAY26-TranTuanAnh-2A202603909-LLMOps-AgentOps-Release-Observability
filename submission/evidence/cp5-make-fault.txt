@@ -1,0 +1,2 @@
+Đã tạo release/bundles/v3-hotfix.yaml từ production v2.
+Commit message của đồng nghiệp: "Giảm chi phí output token theo yêu cầu tài chính"  ->  digest sha256:1167deaa6f321120

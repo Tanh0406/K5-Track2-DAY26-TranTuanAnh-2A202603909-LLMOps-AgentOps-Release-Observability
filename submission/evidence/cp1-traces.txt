@@ -1,0 +1,9 @@
+CP1 — trace id lấy từ Langfuse Cloud (GET /api/public/v2/observations, GET /api/public/v3/scores), lần chạy 2026-12-12 10:17:51–10:17:59 UTC
+Model: gemini-3.5-flash-lite (gemini-3.5-flash trả 503 UNAVAILABLE "high demand" lúc ~10:12–10:17 UTC)
+
+Example 1  hello_agent + tool          6baef4ca272fa8a077e807c0f43405dd  invocation [hello_app] > agent_run [hello_agent] > call_llm, TOOL say_hello, call_llm
+Example 2  hello-agent-request          06fce51d2ac460b0a4a97fb2ba3bafea  langfuse.trace.name=hello-agent-request, tags=[google-adk, cookbook], metadata example=named-trace
+Example 3  research-pipeline            08267339da10bffc520ecb08c3af5cdd  invoke_workflow research_pipeline > agent_run [researcher] (call_llm 20 in / 49 out) > agent_run [writer] (call_llm 107 in / 40 out)
+Example 4  adk-request + score          7e7dc9503f0ceb8053cd28cf840e0044  SPAN adk-request > agent_run [hello_agent]; score user-feedback = 1 (NUMERIC, source API)
+
+Script in: "Scored trace_id: 7e7dc9503f0ceb8053cd28cf840e0044" (xem cp1-run.log)
