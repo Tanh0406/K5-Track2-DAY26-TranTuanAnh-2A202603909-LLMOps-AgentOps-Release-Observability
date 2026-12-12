@@ -6,7 +6,7 @@
 
 - Họ tên: Trần Tuấn Anh
 - MSSV (trùng `student.yaml`): 2A202603909
-- Email: *(điền email LMS)*
+- Email: 26ai.anhtt6@vinuni.edu.vn
 - Link repository: https://github.com/Tanh0406/K5-Track2-DAY26-TranTuanAnh-2A202603909-LLMOps-AgentOps-Release-Observability
 - Dataset version (in ra khi chạy `eval`): `ds-f15046eda5` (bộ chính, 20 ticket) · `ds-8fef0c3c26` (bộ peak, 20 ticket)
 - Hệ điều hành / Python: Windows 10 Pro 19045 / Python 3.11.9 (venv), google-adk 2.16.1, langfuse 4.18.0
